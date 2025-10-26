@@ -29,7 +29,7 @@ id,WeightCategory
 15560,Overweight_Level_I
 15561,Insufficient_Weight
 15562,Overweight_Level_II
-15563,Overweight_Level_II
+15563,Normal_Weight
 15564,Obesity_Type_I
 15565,Normal_Weight
 15566,Normal_Weight
@@ -89,7 +89,7 @@ id,WeightCategory
 15620,Normal_Weight
 15621,Insufficient_Weight
 15622,Obesity_Type_III
-15623,Overweight_Level_II
+15623,Obesity_Type_I
 15624,Obesity_Type_I
 15625,Overweight_Level_II
 15626,Overweight_Level_II
@@ -125,7 +125,7 @@ id,WeightCategory
 15656,Obesity_Type_I
 15657,Obesity_Type_II
 15658,Obesity_Type_III
-15659,Overweight_Level_I
+15659,Overweight_Level_II
 15660,Obesity_Type_III
 15661,Overweight_Level_I
 15662,Obesity_Type_III
@@ -209,7 +209,7 @@ id,WeightCategory
 15740,Normal_Weight
 15741,Obesity_Type_II
 15742,Obesity_Type_I
-15743,Normal_Weight
+15743,Overweight_Level_I
 15744,Insufficient_Weight
 15745,Overweight_Level_II
 15746,Insufficient_Weight
@@ -275,13 +275,13 @@ id,WeightCategory
 15806,Obesity_Type_III
 15807,Obesity_Type_III
 15808,Insufficient_Weight
-15809,Normal_Weight
+15809,Overweight_Level_II
 15810,Normal_Weight
 15811,Obesity_Type_III
 15812,Obesity_Type_II
 15813,Obesity_Type_II
 15814,Overweight_Level_I
-15815,Overweight_Level_I
+15815,Overweight_Level_II
 15816,Obesity_Type_II
 15817,Obesity_Type_I
 15818,Obesity_Type_I
@@ -318,7 +318,7 @@ id,WeightCategory
 15849,Obesity_Type_II
 15850,Obesity_Type_I
 15851,Obesity_Type_III
-15852,Normal_Weight
+15852,Overweight_Level_I
 15853,Insufficient_Weight
 15854,Normal_Weight
 15855,Obesity_Type_I
@@ -371,7 +371,7 @@ id,WeightCategory
 15902,Obesity_Type_III
 15903,Obesity_Type_II
 15904,Overweight_Level_I
-15905,Obesity_Type_I
+15905,Overweight_Level_II
 15906,Overweight_Level_II
 15907,Obesity_Type_III
 15908,Normal_Weight
@@ -534,7 +534,7 @@ id,WeightCategory
 16065,Obesity_Type_I
 16066,Insufficient_Weight
 16067,Obesity_Type_III
-16068,Normal_Weight
+16068,Overweight_Level_I
 16069,Obesity_Type_I
 16070,Obesity_Type_II
 16071,Normal_Weight
@@ -556,7 +556,7 @@ id,WeightCategory
 16087,Insufficient_Weight
 16088,Obesity_Type_III
 16089,Obesity_Type_II
-16090,Overweight_Level_I
+16090,Normal_Weight
 16091,Obesity_Type_III
 16092,Obesity_Type_III
 16093,Obesity_Type_II
@@ -617,7 +617,7 @@ id,WeightCategory
 16148,Obesity_Type_I
 16149,Obesity_Type_III
 16150,Obesity_Type_III
-16151,Overweight_Level_I
+16151,Overweight_Level_II
 16152,Obesity_Type_III
 16153,Obesity_Type_III
 16154,Obesity_Type_III
@@ -628,7 +628,7 @@ id,WeightCategory
 16159,Overweight_Level_I
 16160,Obesity_Type_III
 16161,Overweight_Level_II
-16162,Obesity_Type_I
+16162,Overweight_Level_II
 16163,Overweight_Level_II
 16164,Overweight_Level_I
 16165,Overweight_Level_II
@@ -655,7 +655,7 @@ id,WeightCategory
 16186,Obesity_Type_III
 16187,Overweight_Level_II
 16188,Overweight_Level_I
-16189,Overweight_Level_II
+16189,Overweight_Level_I
 16190,Insufficient_Weight
 16191,Normal_Weight
 16192,Obesity_Type_III
@@ -671,7 +671,7 @@ id,WeightCategory
 16202,Normal_Weight
 16203,Normal_Weight
 16204,Obesity_Type_II
-16205,Overweight_Level_II
+16205,Normal_Weight
 16206,Normal_Weight
 16207,Obesity_Type_III
 16208,Overweight_Level_II
@@ -912,7 +912,7 @@ id,WeightCategory
 16443,Overweight_Level_I
 16444,Obesity_Type_II
 16445,Normal_Weight
-16446,Normal_Weight
+16446,Insufficient_Weight
 16447,Obesity_Type_I
 16448,Normal_Weight
 16449,Overweight_Level_II
@@ -1085,7 +1085,7 @@ id,WeightCategory
 16616,Obesity_Type_III
 16617,Obesity_Type_II
 16618,Obesity_Type_III
-16619,Overweight_Level_I
+16619,Overweight_Level_II
 16620,Obesity_Type_III
 16621,Obesity_Type_II
 16622,Overweight_Level_II
@@ -1098,13 +1098,13 @@ id,WeightCategory
 16629,Obesity_Type_III
 16630,Normal_Weight
 16631,Obesity_Type_III
-16632,Overweight_Level_I
+16632,Normal_Weight
 16633,Obesity_Type_II
 16634,Overweight_Level_I
 16635,Insufficient_Weight
 16636,Overweight_Level_II
 16637,Obesity_Type_I
-16638,Overweight_Level_II
+16638,Obesity_Type_I
 16639,Obesity_Type_III
 16640,Obesity_Type_I
 16641,Overweight_Level_II
@@ -1302,7 +1302,7 @@ id,WeightCategory
 16833,Normal_Weight
 16834,Obesity_Type_I
 16835,Insufficient_Weight
-16836,Overweight_Level_I
+16836,Overweight_Level_II
 16837,Obesity_Type_II
 16838,Normal_Weight
 16839,Obesity_Type_III
@@ -1482,7 +1482,7 @@ id,WeightCategory
 17013,Obesity_Type_II
 17014,Obesity_Type_III
 17015,Obesity_Type_II
-17016,Overweight_Level_II
+17016,Normal_Weight
 17017,Normal_Weight
 17018,Normal_Weight
 17019,Normal_Weight
@@ -1529,7 +1529,7 @@ id,WeightCategory
 17060,Overweight_Level_II
 17061,Obesity_Type_III
 17062,Obesity_Type_III
-17063,Insufficient_Weight
+17063,Normal_Weight
 17064,Obesity_Type_II
 17065,Obesity_Type_I
 17066,Obesity_Type_III
@@ -1537,7 +1537,7 @@ id,WeightCategory
 17068,Insufficient_Weight
 17069,Overweight_Level_I
 17070,Insufficient_Weight
-17071,Overweight_Level_I
+17071,Normal_Weight
 17072,Obesity_Type_III
 17073,Obesity_Type_I
 17074,Obesity_Type_II
@@ -1633,7 +1633,7 @@ id,WeightCategory
 17164,Normal_Weight
 17165,Overweight_Level_II
 17166,Normal_Weight
-17167,Normal_Weight
+17167,Overweight_Level_I
 17168,Obesity_Type_II
 17169,Insufficient_Weight
 17170,Obesity_Type_II
@@ -1847,7 +1847,7 @@ id,WeightCategory
 17378,Overweight_Level_II
 17379,Overweight_Level_I
 17380,Obesity_Type_II
-17381,Normal_Weight
+17381,Insufficient_Weight
 17382,Obesity_Type_III
 17383,Insufficient_Weight
 17384,Insufficient_Weight
@@ -2106,7 +2106,7 @@ id,WeightCategory
 17637,Normal_Weight
 17638,Obesity_Type_II
 17639,Obesity_Type_III
-17640,Overweight_Level_II
+17640,Obesity_Type_I
 17641,Obesity_Type_I
 17642,Overweight_Level_I
 17643,Insufficient_Weight
@@ -2149,15 +2149,15 @@ id,WeightCategory
 17680,Overweight_Level_II
 17681,Obesity_Type_III
 17682,Obesity_Type_III
-17683,Overweight_Level_I
+17683,Overweight_Level_II
 17684,Overweight_Level_I
-17685,Normal_Weight
+17685,Insufficient_Weight
 17686,Insufficient_Weight
 17687,Obesity_Type_II
 17688,Overweight_Level_I
 17689,Obesity_Type_III
 17690,Obesity_Type_III
-17691,Normal_Weight
+17691,Insufficient_Weight
 17692,Insufficient_Weight
 17693,Normal_Weight
 17694,Overweight_Level_II
@@ -2225,7 +2225,7 @@ id,WeightCategory
 17756,Obesity_Type_III
 17757,Overweight_Level_I
 17758,Overweight_Level_II
-17759,Overweight_Level_II
+17759,Overweight_Level_I
 17760,Obesity_Type_II
 17761,Obesity_Type_II
 17762,Normal_Weight
@@ -2344,7 +2344,7 @@ id,WeightCategory
 17875,Obesity_Type_III
 17876,Overweight_Level_II
 17877,Overweight_Level_II
-17878,Normal_Weight
+17878,Insufficient_Weight
 17879,Normal_Weight
 17880,Obesity_Type_II
 17881,Obesity_Type_III
@@ -2376,7 +2376,7 @@ id,WeightCategory
 17907,Normal_Weight
 17908,Normal_Weight
 17909,Overweight_Level_I
-17910,Overweight_Level_I
+17910,Normal_Weight
 17911,Obesity_Type_I
 17912,Normal_Weight
 17913,Obesity_Type_III
@@ -2384,7 +2384,7 @@ id,WeightCategory
 17915,Obesity_Type_II
 17916,Overweight_Level_I
 17917,Normal_Weight
-17918,Overweight_Level_II
+17918,Normal_Weight
 17919,Overweight_Level_I
 17920,Normal_Weight
 17921,Obesity_Type_I
@@ -2493,7 +2493,7 @@ id,WeightCategory
 18024,Obesity_Type_III
 18025,Obesity_Type_III
 18026,Obesity_Type_II
-18027,Overweight_Level_II
+18027,Obesity_Type_I
 18028,Overweight_Level_II
 18029,Obesity_Type_II
 18030,Normal_Weight
@@ -2501,7 +2501,7 @@ id,WeightCategory
 18032,Obesity_Type_III
 18033,Obesity_Type_II
 18034,Normal_Weight
-18035,Normal_Weight
+18035,Overweight_Level_I
 18036,Overweight_Level_II
 18037,Obesity_Type_I
 18038,Obesity_Type_III
@@ -2522,7 +2522,7 @@ id,WeightCategory
 18053,Obesity_Type_III
 18054,Normal_Weight
 18055,Insufficient_Weight
-18056,Normal_Weight
+18056,Overweight_Level_I
 18057,Insufficient_Weight
 18058,Overweight_Level_II
 18059,Overweight_Level_I
@@ -2571,13 +2571,13 @@ id,WeightCategory
 18102,Overweight_Level_II
 18103,Insufficient_Weight
 18104,Insufficient_Weight
-18105,Obesity_Type_I
+18105,Overweight_Level_II
 18106,Obesity_Type_II
 18107,Overweight_Level_II
 18108,Obesity_Type_III
 18109,Obesity_Type_I
 18110,Insufficient_Weight
-18111,Normal_Weight
+18111,Insufficient_Weight
 18112,Insufficient_Weight
 18113,Insufficient_Weight
 18114,Normal_Weight
@@ -2642,7 +2642,7 @@ id,WeightCategory
 18173,Overweight_Level_II
 18174,Overweight_Level_I
 18175,Obesity_Type_III
-18176,Overweight_Level_I
+18176,Normal_Weight
 18177,Obesity_Type_III
 18178,Obesity_Type_I
 18179,Obesity_Type_III
@@ -2663,7 +2663,7 @@ id,WeightCategory
 18194,Obesity_Type_III
 18195,Obesity_Type_II
 18196,Normal_Weight
-18197,Overweight_Level_II
+18197,Overweight_Level_I
 18198,Obesity_Type_III
 18199,Obesity_Type_II
 18200,Overweight_Level_I
@@ -2677,7 +2677,7 @@ id,WeightCategory
 18208,Obesity_Type_I
 18209,Overweight_Level_II
 18210,Normal_Weight
-18211,Overweight_Level_I
+18211,Overweight_Level_II
 18212,Obesity_Type_III
 18213,Overweight_Level_I
 18214,Overweight_Level_II
@@ -2702,7 +2702,7 @@ id,WeightCategory
 18233,Overweight_Level_I
 18234,Obesity_Type_I
 18235,Overweight_Level_II
-18236,Overweight_Level_I
+18236,Normal_Weight
 18237,Obesity_Type_III
 18238,Obesity_Type_II
 18239,Overweight_Level_II
@@ -2786,7 +2786,7 @@ id,WeightCategory
 18317,Obesity_Type_III
 18318,Obesity_Type_I
 18319,Obesity_Type_III
-18320,Overweight_Level_II
+18320,Normal_Weight
 18321,Insufficient_Weight
 18322,Normal_Weight
 18323,Obesity_Type_III
@@ -2847,7 +2847,7 @@ id,WeightCategory
 18378,Overweight_Level_I
 18379,Obesity_Type_III
 18380,Overweight_Level_I
-18381,Normal_Weight
+18381,Overweight_Level_I
 18382,Normal_Weight
 18383,Normal_Weight
 18384,Overweight_Level_I
@@ -2915,7 +2915,7 @@ id,WeightCategory
 18446,Obesity_Type_I
 18447,Obesity_Type_III
 18448,Overweight_Level_II
-18449,Obesity_Type_I
+18449,Obesity_Type_II
 18450,Overweight_Level_II
 18451,Insufficient_Weight
 18452,Obesity_Type_III
@@ -2948,7 +2948,7 @@ id,WeightCategory
 18479,Obesity_Type_II
 18480,Obesity_Type_III
 18481,Normal_Weight
-18482,Overweight_Level_II
+18482,Overweight_Level_I
 18483,Overweight_Level_I
 18484,Obesity_Type_III
 18485,Obesity_Type_I
@@ -3024,7 +3024,7 @@ id,WeightCategory
 18555,Overweight_Level_II
 18556,Normal_Weight
 18557,Overweight_Level_II
-18558,Obesity_Type_I
+18558,Obesity_Type_II
 18559,Overweight_Level_II
 18560,Obesity_Type_I
 18561,Normal_Weight
@@ -3067,7 +3067,7 @@ id,WeightCategory
 18598,Insufficient_Weight
 18599,Normal_Weight
 18600,Obesity_Type_III
-18601,Obesity_Type_I
+18601,Overweight_Level_II
 18602,Insufficient_Weight
 18603,Overweight_Level_I
 18604,Overweight_Level_I
@@ -3118,7 +3118,7 @@ id,WeightCategory
 18649,Obesity_Type_III
 18650,Overweight_Level_I
 18651,Insufficient_Weight
-18652,Insufficient_Weight
+18652,Normal_Weight
 18653,Overweight_Level_I
 18654,Obesity_Type_I
 18655,Insufficient_Weight
@@ -3148,7 +3148,7 @@ id,WeightCategory
 18679,Normal_Weight
 18680,Obesity_Type_II
 18681,Overweight_Level_II
-18682,Overweight_Level_I
+18682,Overweight_Level_II
 18683,Obesity_Type_II
 18684,Obesity_Type_III
 18685,Overweight_Level_I
@@ -3172,7 +3172,7 @@ id,WeightCategory
 18703,Obesity_Type_III
 18704,Overweight_Level_II
 18705,Normal_Weight
-18706,Overweight_Level_I
+18706,Obesity_Type_I
 18707,Obesity_Type_II
 18708,Obesity_Type_III
 18709,Overweight_Level_II
@@ -3190,13 +3190,13 @@ id,WeightCategory
 18721,Insufficient_Weight
 18722,Obesity_Type_I
 18723,Overweight_Level_I
-18724,Overweight_Level_I
+18724,Overweight_Level_II
 18725,Obesity_Type_I
 18726,Normal_Weight
 18727,Overweight_Level_I
 18728,Normal_Weight
 18729,Obesity_Type_II
-18730,Overweight_Level_II
+18730,Overweight_Level_I
 18731,Overweight_Level_II
 18732,Overweight_Level_I
 18733,Obesity_Type_I
@@ -3463,7 +3463,7 @@ id,WeightCategory
 18994,Obesity_Type_II
 18995,Overweight_Level_II
 18996,Obesity_Type_II
-18997,Insufficient_Weight
+18997,Normal_Weight
 18998,Obesity_Type_II
 18999,Overweight_Level_II
 19000,Normal_Weight
@@ -3497,7 +3497,7 @@ id,WeightCategory
 19028,Insufficient_Weight
 19029,Normal_Weight
 19030,Obesity_Type_III
-19031,Overweight_Level_II
+19031,Normal_Weight
 19032,Obesity_Type_I
 19033,Overweight_Level_II
 19034,Overweight_Level_II
@@ -3534,7 +3534,7 @@ id,WeightCategory
 19065,Obesity_Type_I
 19066,Overweight_Level_II
 19067,Obesity_Type_II
-19068,Overweight_Level_II
+19068,Obesity_Type_I
 19069,Overweight_Level_II
 19070,Obesity_Type_III
 19071,Obesity_Type_I
@@ -3550,7 +3550,7 @@ id,WeightCategory
 19081,Normal_Weight
 19082,Obesity_Type_III
 19083,Normal_Weight
-19084,Obesity_Type_I
+19084,Obesity_Type_II
 19085,Insufficient_Weight
 19086,Normal_Weight
 19087,Insufficient_Weight
@@ -3561,7 +3561,7 @@ id,WeightCategory
 19092,Obesity_Type_I
 19093,Obesity_Type_II
 19094,Insufficient_Weight
-19095,Obesity_Type_I
+19095,Overweight_Level_II
 19096,Obesity_Type_III
 19097,Insufficient_Weight
 19098,Obesity_Type_II
@@ -3611,10 +3611,10 @@ id,WeightCategory
 19142,Obesity_Type_III
 19143,Overweight_Level_II
 19144,Obesity_Type_II
-19145,Overweight_Level_I
+19145,Normal_Weight
 19146,Obesity_Type_III
 19147,Obesity_Type_II
-19148,Obesity_Type_I
+19148,Obesity_Type_II
 19149,Overweight_Level_II
 19150,Insufficient_Weight
 19151,Overweight_Level_I
@@ -3754,7 +3754,7 @@ id,WeightCategory
 19285,Obesity_Type_I
 19286,Overweight_Level_II
 19287,Obesity_Type_II
-19288,Normal_Weight
+19288,Overweight_Level_I
 19289,Obesity_Type_I
 19290,Overweight_Level_I
 19291,Obesity_Type_I
@@ -3962,7 +3962,7 @@ id,WeightCategory
 19493,Obesity_Type_III
 19494,Obesity_Type_I
 19495,Obesity_Type_I
-19496,Obesity_Type_I
+19496,Overweight_Level_II
 19497,Insufficient_Weight
 19498,Obesity_Type_II
 19499,Obesity_Type_I
@@ -4046,7 +4046,7 @@ id,WeightCategory
 19577,Obesity_Type_III
 19578,Overweight_Level_I
 19579,Overweight_Level_II
-19580,Obesity_Type_I
+19580,Overweight_Level_II
 19581,Obesity_Type_I
 19582,Obesity_Type_II
 19583,Insufficient_Weight
@@ -4058,7 +4058,7 @@ id,WeightCategory
 19589,Obesity_Type_I
 19590,Obesity_Type_II
 19591,Obesity_Type_III
-19592,Obesity_Type_I
+19592,Overweight_Level_II
 19593,Overweight_Level_II
 19594,Obesity_Type_III
 19595,Overweight_Level_I
@@ -4076,7 +4076,7 @@ id,WeightCategory
 19607,Obesity_Type_I
 19608,Obesity_Type_II
 19609,Overweight_Level_II
-19610,Overweight_Level_II
+19610,Overweight_Level_I
 19611,Obesity_Type_I
 19612,Overweight_Level_I
 19613,Normal_Weight
@@ -4126,7 +4126,7 @@ id,WeightCategory
 19657,Obesity_Type_I
 19658,Overweight_Level_II
 19659,Obesity_Type_III
-19660,Normal_Weight
+19660,Overweight_Level_II
 19661,Obesity_Type_II
 19662,Obesity_Type_II
 19663,Obesity_Type_I
@@ -4223,7 +4223,7 @@ id,WeightCategory
 19754,Obesity_Type_I
 19755,Insufficient_Weight
 19756,Normal_Weight
-19757,Normal_Weight
+19757,Overweight_Level_I
 19758,Obesity_Type_III
 19759,Obesity_Type_II
 19760,Overweight_Level_I
@@ -4250,7 +4250,7 @@ id,WeightCategory
 19781,Obesity_Type_II
 19782,Obesity_Type_I
 19783,Normal_Weight
-19784,Overweight_Level_II
+19784,Overweight_Level_I
 19785,Obesity_Type_I
 19786,Insufficient_Weight
 19787,Normal_Weight
@@ -4302,7 +4302,7 @@ id,WeightCategory
 19833,Obesity_Type_I
 19834,Obesity_Type_III
 19835,Overweight_Level_I
-19836,Overweight_Level_I
+19836,Normal_Weight
 19837,Obesity_Type_II
 19838,Obesity_Type_I
 19839,Obesity_Type_II
@@ -4443,7 +4443,7 @@ id,WeightCategory
 19974,Obesity_Type_II
 19975,Insufficient_Weight
 19976,Insufficient_Weight
-19977,Overweight_Level_II
+19977,Obesity_Type_I
 19978,Obesity_Type_II
 19979,Normal_Weight
 19980,Obesity_Type_II
@@ -4485,7 +4485,7 @@ id,WeightCategory
 20016,Obesity_Type_III
 20017,Overweight_Level_I
 20018,Overweight_Level_II
-20019,Insufficient_Weight
+20019,Normal_Weight
 20020,Obesity_Type_III
 20021,Obesity_Type_III
 20022,Obesity_Type_III
@@ -4585,7 +4585,7 @@ id,WeightCategory
 20116,Obesity_Type_II
 20117,Obesity_Type_III
 20118,Obesity_Type_I
-20119,Overweight_Level_II
+20119,Overweight_Level_I
 20120,Insufficient_Weight
 20121,Obesity_Type_II
 20122,Obesity_Type_II
@@ -4636,7 +4636,7 @@ id,WeightCategory
 20167,Normal_Weight
 20168,Normal_Weight
 20169,Obesity_Type_III
-20170,Overweight_Level_II
+20170,Overweight_Level_I
 20171,Normal_Weight
 20172,Obesity_Type_I
 20173,Insufficient_Weight
@@ -4662,7 +4662,7 @@ id,WeightCategory
 20193,Obesity_Type_III
 20194,Overweight_Level_II
 20195,Obesity_Type_I
-20196,Overweight_Level_II
+20196,Normal_Weight
 20197,Obesity_Type_II
 20198,Obesity_Type_I
 20199,Overweight_Level_II
@@ -4716,7 +4716,7 @@ id,WeightCategory
 20247,Obesity_Type_III
 20248,Obesity_Type_II
 20249,Obesity_Type_II
-20250,Overweight_Level_II
+20250,Overweight_Level_I
 20251,Obesity_Type_I
 20252,Obesity_Type_III
 20253,Overweight_Level_II
@@ -4781,7 +4781,7 @@ id,WeightCategory
 20312,Obesity_Type_II
 20313,Obesity_Type_III
 20314,Obesity_Type_I
-20315,Overweight_Level_II
+20315,Overweight_Level_I
 20316,Obesity_Type_III
 20317,Overweight_Level_I
 20318,Normal_Weight
@@ -4793,7 +4793,7 @@ id,WeightCategory
 20324,Normal_Weight
 20325,Obesity_Type_III
 20326,Insufficient_Weight
-20327,Normal_Weight
+20327,Overweight_Level_I
 20328,Insufficient_Weight
 20329,Obesity_Type_I
 20330,Obesity_Type_III
@@ -4821,7 +4821,7 @@ id,WeightCategory
 20352,Obesity_Type_I
 20353,Insufficient_Weight
 20354,Obesity_Type_II
-20355,Overweight_Level_I
+20355,Normal_Weight
 20356,Obesity_Type_I
 20357,Insufficient_Weight
 20358,Obesity_Type_I
@@ -4881,20 +4881,20 @@ id,WeightCategory
 20412,Overweight_Level_II
 20413,Obesity_Type_III
 20414,Overweight_Level_II
-20415,Normal_Weight
+20415,Insufficient_Weight
 20416,Obesity_Type_I
 20417,Obesity_Type_III
 20418,Obesity_Type_II
-20419,Normal_Weight
+20419,Overweight_Level_I
 20420,Overweight_Level_II
 20421,Normal_Weight
 20422,Normal_Weight
-20423,Normal_Weight
+20423,Insufficient_Weight
 20424,Normal_Weight
 20425,Obesity_Type_III
 20426,Overweight_Level_II
 20427,Normal_Weight
-20428,Normal_Weight
+20428,Insufficient_Weight
 20429,Obesity_Type_III
 20430,Normal_Weight
 20431,Insufficient_Weight
@@ -4970,7 +4970,7 @@ id,WeightCategory
 20501,Obesity_Type_III
 20502,Normal_Weight
 20503,Obesity_Type_I
-20504,Normal_Weight
+20504,Overweight_Level_I
 20505,Obesity_Type_III
 20506,Obesity_Type_I
 20507,Obesity_Type_III
@@ -5062,7 +5062,7 @@ id,WeightCategory
 20593,Overweight_Level_I
 20594,Obesity_Type_I
 20595,Obesity_Type_II
-20596,Overweight_Level_I
+20596,Overweight_Level_II
 20597,Obesity_Type_I
 20598,Obesity_Type_II
 20599,Obesity_Type_II
@@ -5080,7 +5080,7 @@ id,WeightCategory
 20611,Obesity_Type_III
 20612,Obesity_Type_III
 20613,Obesity_Type_I
-20614,Obesity_Type_I
+20614,Overweight_Level_II
 20615,Normal_Weight
 20616,Obesity_Type_III
 20617,Obesity_Type_III
@@ -5095,7 +5095,7 @@ id,WeightCategory
 20626,Obesity_Type_III
 20627,Insufficient_Weight
 20628,Obesity_Type_I
-20629,Overweight_Level_I
+20629,Normal_Weight
 20630,Obesity_Type_III
 20631,Obesity_Type_I
 20632,Obesity_Type_III
@@ -5139,8 +5139,8 @@ id,WeightCategory
 20670,Obesity_Type_II
 20671,Obesity_Type_III
 20672,Obesity_Type_II
-20673,Overweight_Level_II
-20674,Overweight_Level_I
+20673,Overweight_Level_I
+20674,Overweight_Level_II
 20675,Normal_Weight
 20676,Obesity_Type_I
 20677,Insufficient_Weight
@@ -5154,8 +5154,8 @@ id,WeightCategory
 20685,Obesity_Type_III
 20686,Obesity_Type_I
 20687,Insufficient_Weight
-20688,Obesity_Type_I
-20689,Overweight_Level_II
+20688,Obesity_Type_II
+20689,Overweight_Level_I
 20690,Overweight_Level_II
 20691,Obesity_Type_II
 20692,Normal_Weight
@@ -5169,7 +5169,7 @@ id,WeightCategory
 20700,Normal_Weight
 20701,Obesity_Type_II
 20702,Overweight_Level_I
-20703,Normal_Weight
+20703,Insufficient_Weight
 20704,Obesity_Type_I
 20705,Obesity_Type_III
 20706,Overweight_Level_I
@@ -5198,7 +5198,7 @@ id,WeightCategory
 20729,Obesity_Type_I
 20730,Overweight_Level_I
 20731,Overweight_Level_II
-20732,Obesity_Type_I
+20732,Overweight_Level_II
 20733,Obesity_Type_III
 20734,Obesity_Type_II
 20735,Overweight_Level_II
